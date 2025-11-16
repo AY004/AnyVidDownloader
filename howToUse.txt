@@ -1,0 +1,14 @@
+Default
+python3 test.py https://example.com/video-page
+
+Choose output dir and quality
+python3 test.py -o "/path/to/save" -q 1080p https://vimeo.com/12345
+
+Audio-only MP3:
+python3 test.py -a https://soundcloud.com/artist/track
+
+Multiple URLs:
+python3 test.py -q 720p https://site/video1 https://site/video2
+
+Advanced yt-dlp format (overrides defaults):
+python3 test.py --format "bestvideo[ext=webm]+bestaudio/best" https://site/page
